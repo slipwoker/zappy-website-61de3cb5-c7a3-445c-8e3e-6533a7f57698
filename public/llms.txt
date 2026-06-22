@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://k-collectsion-61de3cb5.zappy5.app
+https://example.com
 חנות הפוטוקארדים הרשמית לכל אספני BTS, סטריי קידס, BLACKPINK ו-KATSEYE. כל קלף מקורי 100%, עטוף בשרוול וטופלודר. מצאו את הביאס שלכם והשלימו את האוסף עוד היום — אספנות אמיתית מתחילה כאן!
 
 ### אותנטיות ואכפתיות
-https://k-collectsion-61de3cb5.zappy5.app/authenticity-care
+https://example.com/authenticity-care
 אצלנו כל פוטוקארד של black pink black pink נבדק בקפידה, נארז בשרוול ארכיוני ומוכן למסירה באהבה. גלו איך אנחנו שומרים על האוסף שלכם מושלם ומוגן — בואו להרגיש את ההבדל!
 
 ### שאלות נפוצות
-https://k-collectsion-61de3cb5.zappy5.app/faq
+https://example.com/faq
 איך יודעים שפוטוקארד black pink black pink הוא מקורי? מה עושים אם הקלף הגיע פגום? כל התשובות לשאלות הכי חמות של אספני קיי-פופ מחכות לכם כאן — כנסו וקבלו שקט נפשי!
 
 ### צור קשר
-https://k-collectsion-61de3cb5.zappy5.app/contact
+https://example.com/contact
 יש שאלה על פוטוקארד נדיר של black black pink? רוצים להזמין קלף מיוחד? מלאו את הטופס ונדבר על כל מה שקשור לאוסף שלכם — אנחנו כאן כדי לעזור לכם למצוא את האוצר הבא!
 
 ### Products
-https://k-collectsion-61de3cb5.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - K-collectsion
 
 ### Cart
-https://k-collectsion-61de3cb5.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://k-collectsion-61de3cb5.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://k-collectsion-61de3cb5.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://k-collectsion-61de3cb5.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://k-collectsion-61de3cb5.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://k-collectsion-61de3cb5.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - K-collectsion
 
 ### Category
-https://k-collectsion-61de3cb5.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - K-collectsion
 
 ### תודה שפנית אלינו
-https://k-collectsion-61de3cb5.zappy5.app/thank-you
+https://example.com/thank-you
 K-collectsion - תודה שפנית אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://k-collectsion-61de3cb5.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://k-collectsion-61de3cb5.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://k-collectsion-61de3cb5.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -105,8 +105,8 @@ E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://k-collectsion-61de3cb5.zappy5.app/sitemap.xml
-- Robots: https://k-collectsion-61de3cb5.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://k-collectsion-61de3cb5.zappy5.app/llms-full.txt
-- Products (JSON): https://k-collectsion-61de3cb5.zappy5.app/products.json
-- Products (Google Merchant RSS): https://k-collectsion-61de3cb5.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

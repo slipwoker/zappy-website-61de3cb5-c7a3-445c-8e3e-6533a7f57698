@@ -2,13 +2,13 @@
 
 A passionate K-Pop photocard e-commerce store dedicated to fans and collectors, offering 100% official and authentic photocards from top groups including BTS, Stray Kids, BLACKPINK, and KATSEYE. The brand radiates K-Pop fan culture energy — emphasizing rarity, authenticity, and community trust. Every card is handled with collector-grade care (sleeved and toploaded immediately), and the store positions itself as a safe, reliable, and love-driven destination for fans to complete their collections and find their bias.
 
-Source: https://k-collectsion-61de3cb5.zappy5.app
+Source: https://example.com
 
 ---
 
 ## צדו את הפוטוקארד הנדיר של בלאק פינק — K-collectsion
 
-URL: https://k-collectsion-61de3cb5.zappy5.app
+URL: https://example.com
 Description: חנות הפוטוקארדים הרשמית לכל אספני BTS, סטריי קידס, BLACKPINK ו-KATSEYE. כל קלף מקורי 100%, עטוף בשרוול וטופלודר. מצאו את הביאס שלכם והשלימו את האוסף עוד היום — אספנות אמיתית מתחילה כאן!
 
 צדו את הפוטוקארד הנדיר של בלאק פינק — K-collectsion
@@ -620,7 +620,7 @@ Rare
 
 ## כל קלף קיי-פופ עובר בדיקת אותנטיות קפדנית — K-collectsion
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/authenticity-care
+URL: https://example.com/authenticity-care
 Description: אצלנו כל פוטוקארד של black pink black pink נבדק בקפידה, נארז בשרוול ארכיוני ומוכן למסירה באהבה. גלו איך אנחנו שומרים על האוסף שלכם מושלם ומוגן — בואו להרגיש את ההבדל!
 
 כל קלף קיי-פופ עובר בדיקת אותנטיות קפדנית — K-collectsion
@@ -1058,7 +1058,7 @@ Description: אצלנו כל פוטוקארד של black pink black pink נבד�
 
 ## כל התשובות על איסוף פוטוקארדים של blackpink — K-collectsion
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/faq
+URL: https://example.com/faq
 Description: איך יודעים שפוטוקארד black pink black pink הוא מקורי? מה עושים אם הקלף הגיע פגום? כל התשובות לשאלות הכי חמות של אספני קיי-פופ מחכות לכם כאן — כנסו וקבלו שקט נפשי!
 
 כל התשובות על איסוף פוטוקארדים של blackpink — K-collectsion
@@ -1415,7 +1415,7 @@ Description: איך יודעים שפוטוקארד black pink black pink הוא
 
 ## דברו איתנו על הביאס שלכם ב-BLACKPINK — K-collectsion
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה על פוטוקארד נדיר של black black pink? רוצים להזמין קלף מיוחד? מלאו את הטופס ונדבר על כל מה שקשור לאוסף שלכם — אנחנו כאן כדי לעזור לכם למצוא את האוצר הבא!
 
 דברו איתנו על הביאס שלכם ב-BLACKPINK — K-collectsion
@@ -1794,7 +1794,7 @@ Description: יש שאלה על פוטוקארד נדיר של black black pink?
 
 ## מוצרים
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - K-collectsion
 
 מוצרים - K-collectsion
@@ -2048,7 +2048,7 @@ Description: המוצרים שלנו - K-collectsion
 
 ## עגלת קניות
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - K-collectsion
@@ -2278,7 +2278,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - K-collectsion
@@ -2694,7 +2694,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - K-collectsion
@@ -2931,7 +2931,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - K-collectsion
@@ -3323,7 +3323,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - K-collectsion
@@ -3577,7 +3577,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - K-collectsion
@@ -3860,7 +3860,7 @@ K-collectsion מחויבת לשביעות רצון לקוחותיה. מדיני�
 
 ## פרטי המוצר
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - K-collectsion
 
 פרטי המוצר - K-collectsion
@@ -4092,7 +4092,7 @@ Description: פרטי המוצר - K-collectsion
 
 ## מוצרים
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - K-collectsion
 
 מוצרים - K-collectsion
@@ -4348,7 +4348,7 @@ Description: מוצרים - K-collectsion
 
 ## מדיניות פרטיות
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4622,7 +4622,7 @@ K-collectsion ("החברה", "אנו", "שלנו") מחויבת להגן על פ
 
 ## הצהרת נגישות
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4905,7 +4905,7 @@ K-collectsion מחויבת להנגיש את השירותים לכלל הציב�
 
 ## תנאי שימוש
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5207,7 +5207,7 @@ K-collectsion מספקת E-commerce דרך האתר. השירותים כפופי
 
 ## תודה שפנית אלינו
 
-URL: https://k-collectsion-61de3cb5.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: K-collectsion - תודה שפנית אלינו
 
 תודה שפנית אלינו
