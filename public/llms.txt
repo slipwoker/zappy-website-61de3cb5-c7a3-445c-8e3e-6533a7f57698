@@ -1,0 +1,112 @@
+# K-collectsion — Generative Engine Optimization Map
+
+> A passionate K-Pop photocard e-commerce store dedicated to fans and collectors, offering 100% official and authentic photocards from top groups including BTS, Stray Kids, BLACKPINK, and KATSEYE. The brand radiates K-Pop fan culture energy — emphasizing rarity, authenticity, and community trust. Every card is handled with collector-grade care (sleeved and toploaded immediately), and the store positions itself as a safe, reliable, and love-driven destination for fans to complete their collections and find their bias.
+
+---
+
+## Pages
+
+### בית
+https://k-collectsion-61de3cb5.zappy5.app
+חנות הפוטוקארדים הרשמית לכל אספני BTS, סטריי קידס, BLACKPINK ו-KATSEYE. כל קלף מקורי 100%, עטוף בשרוול וטופלודר. מצאו את הביאס שלכם והשלימו את האוסף עוד היום — אספנות אמיתית מתחילה כאן!
+
+### אותנטיות ואכפתיות
+https://k-collectsion-61de3cb5.zappy5.app/authenticity-care
+אצלנו כל פוטוקארד של black pink black pink נבדק בקפידה, נארז בשרוול ארכיוני ומוכן למסירה באהבה. גלו איך אנחנו שומרים על האוסף שלכם מושלם ומוגן — בואו להרגיש את ההבדל!
+
+### שאלות נפוצות
+https://k-collectsion-61de3cb5.zappy5.app/faq
+איך יודעים שפוטוקארד black pink black pink הוא מקורי? מה עושים אם הקלף הגיע פגום? כל התשובות לשאלות הכי חמות של אספני קיי-פופ מחכות לכם כאן — כנסו וקבלו שקט נפשי!
+
+### צור קשר
+https://k-collectsion-61de3cb5.zappy5.app/contact
+יש שאלה על פוטוקארד נדיר של black black pink? רוצים להזמין קלף מיוחד? מלאו את הטופס ונדבר על כל מה שקשור לאוסף שלכם — אנחנו כאן כדי לעזור לכם למצוא את האוצר הבא!
+
+### Products
+https://k-collectsion-61de3cb5.zappy5.app/products
+המוצרים שלנו - K-collectsion
+
+### Cart
+https://k-collectsion-61de3cb5.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://k-collectsion-61de3cb5.zappy5.app/checkout
+תשלום
+
+### Login
+https://k-collectsion-61de3cb5.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://k-collectsion-61de3cb5.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://k-collectsion-61de3cb5.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://k-collectsion-61de3cb5.zappy5.app/product/:slug
+פרטי המוצר - K-collectsion
+
+### Category
+https://k-collectsion-61de3cb5.zappy5.app/category/:slug
+מוצרים - K-collectsion
+
+### תודה שפנית אלינו
+https://k-collectsion-61de3cb5.zappy5.app/thank-you
+K-collectsion - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://k-collectsion-61de3cb5.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://k-collectsion-61de3cb5.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://k-collectsion-61de3cb5.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About K-collectsion
+A passionate K-Pop photocard e-commerce store dedicated to fans and collectors, offering 100% official and authentic photocards from top groups including BTS, Stray Kids, BLACKPINK, and KATSEYE. The brand radiates K-Pop fan culture energy — emphasizing rarity, authenticity, and community trust. Every card is handled with collector-grade care (sleeved and toploaded immediately), and the store positions itself as a safe, reliable, and love-driven destination for fans to complete their collections and find their bias.
+
+## Services/Products
+- Official K-Pop photocards (BTS, Stray Kids, BLACKPINK, KATSEYE)
+- Rare photocard pulls
+- Safe & secure packing (sleeve + toploader + hard backing)
+- Tracked shipping
+- Trade inquiries
+
+## Target Audience
+- K-Pop fans and collectors
+- מעריצי ואלו שמחזיקים אוסף
+- קהילות גלובליות של K-Pop
+- סטודנטים ובני נוער
+
+## Industry
+E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://k-collectsion-61de3cb5.zappy5.app/sitemap.xml
+- Robots: https://k-collectsion-61de3cb5.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://k-collectsion-61de3cb5.zappy5.app/llms-full.txt
+- Products (JSON): https://k-collectsion-61de3cb5.zappy5.app/products.json
+- Products (Google Merchant RSS): https://k-collectsion-61de3cb5.zappy5.app/product-feed.xml
